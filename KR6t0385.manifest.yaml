@@ -1,0 +1,111 @@
+canonical_identifier: bkk:krp/KR6t0385/v1
+canonical_location: https://kanripo.org/bkk/KR6t0385/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0385_001.yaml, hash: 'sha256:247310ce5c273ce110853483e00b2bcba154803d7c68ed414ca1c4cc37a232ca'}
+  - {seq: 2, filename: KR6t0385_002.yaml, hash: 'sha256:4b1be569c94a9154c4ea41d38bfbd17fa0bb2c4beb2dc8a5b2bea527b4b2a529'}
+  - {seq: 3, filename: KR6t0385_003.yaml, hash: 'sha256:a2cf7b044f4fbd1dcac83fc4cf0ff224e794d16dd754e8aa1ef33875b898a30f'}
+  - {seq: 4, filename: KR6t0385_004.yaml, hash: 'sha256:99abdfb5544c55276657fec2216c4cc0f5493a51c6213256d8927db4eb4f5abd'}
+  - {seq: 5, filename: KR6t0385_005.yaml, hash: 'sha256:118edecceb9ea8553cf7911a10740198342787973d7e6f7fa75e6283273dcdbf'}
+  - {seq: 6, filename: KR6t0385_006.yaml, hash: 'sha256:a808836a4b52cde02c8f6e31dec50501854d1184636a8e8225b2ffbbf02724f7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0385_001.markers.yaml, hash: 'sha256:e298ac8842245b8139752049e6878cb3c0649334ca146833d28f5e5739a3d1d8'}
+  - {seq: 2, role: markers, filename: assets/KR6t0385_002.markers.yaml, hash: 'sha256:f8c53cc87e1d643240b8ba2c5f2853a5b430bfc858cce6f33c344b89cb1532d1'}
+  - {seq: 3, role: markers, filename: assets/KR6t0385_003.markers.yaml, hash: 'sha256:84565dbdca7308279450313d54481d23c52ccf245fa55cc8f4420e7f76e44e8b'}
+  - {seq: 4, role: markers, filename: assets/KR6t0385_004.markers.yaml, hash: 'sha256:1f7a6d3d2467126660a4d4457264bef3aab6f762b1d7cb2a3ea959a428f21f57'}
+  - {seq: 5, role: markers, filename: assets/KR6t0385_005.markers.yaml, hash: 'sha256:beecc72ed6a61892fe485972eabdbd2f3460aea2a907a1dff85e266250ac29ab'}
+  - {seq: 6, role: markers, filename: assets/KR6t0385_006.markers.yaml, hash: 'sha256:130a2738ad48315957b2e90895b54681786d6d2615f6a6c08dcf11e8d8082126'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5114
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5810
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4215
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6385
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4879
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5872
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6t0385_T_006-0896a19.h.6
+    span:
+    - body
+    - 0
+    - 5872
+  label: 西方指南抄下末
+  type: section
+  level: 2
+metadata:
+  title: 西方指南鈔
+  identifiers:
+    krp: KR6t0385
+    canon: T
+    vol: '83'
+    'no': '2674'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0385.xml
+  edition:
+    short: bkk
+hash: sha256:9dcc8c133e21681dee7cfa3e81de46a335e856319ce3d181b618af8ca5423f8c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
